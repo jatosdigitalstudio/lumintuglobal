@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
 import destinationsData from '@/data/destinations.json';
 import JobDetailClient from '@/components/pages/JobDetailClient';
@@ -58,13 +59,13 @@ export async function generateMetadata({
   };
 }
 
-export default async function JobDetailPage({
+async function JobDetailContent({
   params,
 }: {
   params: Promise<{ lang: string; id: string }>;
 }) {
   const resolvedParams = await params;
-  const lang = resolvedParams.lang as 'id' | 'en';
+  const lang = (resolvedParams.lang === 'en' ? 'en' : 'id') as 'id' | 'en';
   const { id } = resolvedParams;
 
   // Cari data lowongan
@@ -81,4 +82,16 @@ export default async function JobDetailPage({
 
   // Oper data ke Client Component
   return <JobDetailClient lang={lang} job={job} />;
+}
+
+export default function JobDetailPage({
+  params,
+}: {
+  params: Promise<{ lang: string; id: string }>;
+}) {
+  return (
+    <Suspense fallback={<div className="w-full bg-white min-h-screen pb-24 pt-8" />}>
+      <JobDetailContent params={params} />
+    </Suspense>
+  );
 }
