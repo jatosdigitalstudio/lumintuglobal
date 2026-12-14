@@ -13,8 +13,8 @@ export async function generateMetadata({
   return {
     title: lang === 'id' ? 'Daftar Lowongan Kerja Luar Negeri | Lumintu Global' : 'Overseas Job Listings | Lumintu Global',
     description: lang === 'id' 
-      ? 'Eksplorasi peluang kerja resmi ke Jepang, Jerman, Timur Tengah, dan Malaysia.'
-      : 'Explore official job opportunities to Japan, Germany, Middle East, and Malaysia.',
+      ? 'Eksplorasi peluang kerja resmi ke Korea Selatan, Singapura, Turki, dan Malaysia.'
+      : 'Explore official job opportunities in South Korea, Singapore, Turkey, and Malaysia.',
   };
 }
 

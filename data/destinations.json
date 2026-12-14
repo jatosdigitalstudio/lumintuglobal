@@ -55,6 +55,55 @@
     }
   },
   {
+    "id": "automotive-technician-korea",
+    "track": "skilled",
+    "image": "/images/automotive.jpg",
+    "translations": {
+      "id": {
+        "country": "Korea Selatan",
+        "program": "Teknisi Otomotif",
+        "salary": "Rp 30 - 40 Juta / Bulan",
+        "radarDesc": "Kuota terbatas 15 orang untuk bidang Engine & Electricity, Body Repair, serta Paint/Pengecatan. Kontrak min. 1 tahun & tersedia dana talangan.",
+        "title": "Teknisi Otomotif (Kuota 15 Orang)",
+        "location": "Korea Selatan",
+        "jobDescription": "Program penempatan kerja resmi bagi teknisi otomotif berpengalaman di Korea Selatan dengan kuota terbatas 15 orang dan kontrak kerja minimal 1 tahun. Posisi ini terbuka untuk bidang keahlian Engine & Electricity, Body Repair, serta Paint / Pengecatan, melalui tahapan skrining CV dan verifikasi kualifikasi teknis.",
+        "requirements": [
+          "Laki-laki, usia maksimal 40 tahun",
+          "Pendidikan minimal SMK",
+          "Pengalaman di bidang otomotif 5–10 tahun (Engine & Electricity, Body Repair, atau Paint/Pengecatan)",
+          "Siap mengikuti skrining CV & verifikasi kualifikasi teknis"
+        ],
+        "benefits": [
+          "Gaji Rp 30.000.000 – Rp 40.000.000 per bulan",
+          "Kontrak kerja resmi minimal 1 tahun",
+          "Tersedia dukungan dana talangan",
+          "Kuota penempatan eksklusif untuk 15 orang"
+        ]
+      },
+      "en": {
+        "country": "South Korea",
+        "program": "Automotive Technician",
+        "salary": "IDR 30 - 40 Million / Month",
+        "radarDesc": "Limited quota of 15 technicians for Engine & Electricity, Body Repair, and Paint. Min. 1-year contract with financing support available.",
+        "title": "Automotive Technician (15 Quota)",
+        "location": "South Korea",
+        "jobDescription": "Official overseas placement program for experienced automotive technicians in South Korea with a limited quota of 15 people and a minimum 1-year employment contract. Open for Engine & Electricity, Body Repair, and Paint / Refinishing specialists, subject to CV screening and technical qualification verification.",
+        "requirements": [
+          "Male, maximum age 40 years old",
+          "Minimum vocational high school (SMK) education",
+          "5–10 years of automotive experience (Engine & Electricity, Body Repair, or Paint)",
+          "Ready to undergo CV screening and technical qualification verification"
+        ],
+        "benefits": [
+          "Salary of IDR 30,000,000 – IDR 40,000,000 per month",
+          "Official employment contract for a minimum of 1 year",
+          "Bridging financing support (Dana Talangan) available",
+          "Exclusive placement quota for 15 technicians"
+        ]
+      }
+    }
+  },
+  {
     "id": "spa-therapist-turkey",
     "track": "skilled",
     "image": "/images/spa.jpg",

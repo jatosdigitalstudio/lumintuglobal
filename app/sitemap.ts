@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import destinationsData from '@/data/destinations.json';
 
 // Ganti dengan domain asli Anda saat live nanti
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://lumintuglobal.com';
@@ -12,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/peluang-kerja',
     '/peluang-kerja/skilled',
     '/peluang-kerja/general',
+    ...destinationsData.map((dest) => `/peluang-kerja/${dest.id}`),
     '/panduan',
     '/tentang-kami',
     '/kontak',

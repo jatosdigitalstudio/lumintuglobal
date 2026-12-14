@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     default: 'Lumintu Global | Worldwide Employment Partner',
   },
   description: 'Program Penyaluran Kerja Luar Negeri Resmi, Terlatih, dan Berizin bersama Kadin Kabupaten Sukabumi.',
-  keywords: ['P3MI', 'PJTKI resmi', 'lowongan kerja luar negeri', 'kerja jepang', 'kerja malaysia', 'zero cost', 'Lumintu Global', 'PT Limpah Luhur Lumintu', 'Kadin Sukabumi'],
+  keywords: ['P3MI', 'PJTKI resmi', 'lowongan kerja luar negeri', 'kerja korea', 'teknisi otomotif korea', 'kerja jepang', 'kerja malaysia', 'zero cost', 'Lumintu Global', 'PT Limpah Luhur Lumintu', 'Kadin Sukabumi'],
   authors: [{ name: 'Lumintu Global' }],
   openGraph: {
     title: 'Lumintu Global | Worldwide Employment Partner',
